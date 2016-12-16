@@ -5,6 +5,16 @@ I don't need to write a specific server for now. I am going to begin with the re
 
 I will write a simple reusable plugin for my first tests.
 
+Install redmine.
+For my test I don't need a real dbserver
+in database.yml I just configure a sqlite db:
+```
+production:
+    adapter: sqlite3
+    database : redmine
+    dbfile: db/redmine.db # not sure if it is needed...
+```
+
 How to create a redmine plugin?
 http://www.redmine.org/projects/redmine/wiki/FrPlugin_Tutorial 
 
