@@ -15,3 +15,7 @@ edit plugins/happy_tree/init.rb
 
 restart application and go and check plugin detection in admin/plugins section.
 
+generate a controller:
+rails generate redmine_plugin_controller <plugin_name> <controller_name> [<actions>]
+rails generate redmine_plugin_controller happy_tree happy_tree index
+
