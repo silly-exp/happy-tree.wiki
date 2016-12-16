@@ -1,0 +1,17 @@
+Welcome to the happy-tree wiki!
+
+I would like to begin by validating the principles of the usage of a tree for project management.
+I don't need to write a specific server for now. I am going to begin with the redmine rest api as a boot server.
+
+I will write a simple reusable plugin for my first tests.
+
+How to create a redmine plugin?
+http://www.redmine.org/projects/redmine/wiki/FrPlugin_Tutorial 
+
+export RAILS_ENV="production" 
+rails generate redmine_plugin happy_tree
+
+edit plugins/happy_tree/init.rb
+
+restart application and go and check plugin detection in admin/plugins section.
+
